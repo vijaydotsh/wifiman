@@ -1,0 +1,189 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Go build artifacts
+wifiman
+/wifiman
+
+# Debug files
+debug
+debug.exe
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+ *.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Coverage report
+coverage.txt
+coverage.html
+coverage.out
+*.cover
+
+# Profiling output
+*.prof
+*.pprof
+*.cpu
+*.mem
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Configuration files that may contain sensitive data
+config.local.yaml
+config.local.yml
+config.local.json
+
+# Local development files
+*.local
+local/
+
+# Build directories
+build/
+dist/
+bin/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Node modules (if using any UI tools)
+node_modules/
+
+# NPM/Yarn package manager files
+package-lock.json
+yarn.lock
+
+# Local development overrides
+.dockerignore.local
+docker-compose.override.yml
+
+# Local caches and logs
+.cache/
+*.cache
+
+# Test files
+*_test.go
+
+# Go module cache
+$GOPATH/pkg/mod/
+
+# Air live reload tool
+tmp/
+.air.toml
+
+# Local development directories
+.local/
+local_data/
+
+# Configuration files with secrets
+.secrets
+.secrets.yaml
+.secrets.yml
+.secrets.json
+
+# Local state files
+*.state
+*.lock
+
+# Git hooks (if custom)
+.git/hooks/*
+!git/hooks/.gitkeep
+
+# Systemd service files (if any)
+*.service
+*.timer
+
+# Installation prefixes
+/usr/local/bin/wifiman
+/opt/wifiman/
